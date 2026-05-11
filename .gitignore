@@ -1,0 +1,7 @@
+*.txt
+config.yaml
+config.yml
+logs/
+davaindia_*/
+*.mp4
+run.out
